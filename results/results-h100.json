@@ -1,0 +1,62 @@
+{
+  "label": "h100",
+  "base": "https://yalz3sqmq1n8ec-8000.proxy.runpod.net",
+  "ts": "2026-07-19T02:36:07Z",
+  "single_stream_toks": 222.2,
+  "ttft_s": 0.608,
+  "prefill": {
+    "prompt_tokens": 18025,
+    "seconds": 11.06,
+    "toks": 1630
+  },
+  "sweep": [
+    {
+      "concurrency": 1,
+      "requests": 3,
+      "total_tokens": 1152,
+      "wall_s": 6.3,
+      "agg_toks": 184,
+      "per_stream_toks": 184
+    },
+    {
+      "concurrency": 4,
+      "requests": 12,
+      "total_tokens": 4608,
+      "wall_s": 7.7,
+      "agg_toks": 602,
+      "per_stream_toks": 151
+    },
+    {
+      "concurrency": 8,
+      "requests": 24,
+      "total_tokens": 9216,
+      "wall_s": 8.9,
+      "agg_toks": 1030,
+      "per_stream_toks": 130
+    },
+    {
+      "concurrency": 16,
+      "requests": 48,
+      "total_tokens": 18432,
+      "wall_s": 10.9,
+      "agg_toks": 1694,
+      "per_stream_toks": 107
+    },
+    {
+      "concurrency": 32,
+      "requests": 96,
+      "total_tokens": 36864,
+      "wall_s": 25.2,
+      "agg_toks": 1462,
+      "per_stream_toks": 64
+    },
+    {
+      "concurrency": 64,
+      "requests": 192,
+      "total_tokens": 73654,
+      "wall_s": 39.4,
+      "agg_toks": 1869,
+      "per_stream_toks": 50
+    }
+  ]
+}

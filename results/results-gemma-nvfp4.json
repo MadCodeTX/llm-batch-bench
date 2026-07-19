@@ -1,0 +1,53 @@
+{
+  "label": "gemma-nvfp4",
+  "model": "nvidia/Gemma-4-31B-IT-NVFP4",
+  "wall_s": 730.1,
+  "requests_done": 777,
+  "errors": 0,
+  "articles_per_hr": 3831,
+  "prompt_tok_s": 3403,
+  "output_tok_s": 323,
+  "avg_imgs_per_req": 1.94,
+  "avg_prompt_tok": 3198,
+  "avg_out_tok": 304,
+  "lat_p50_s": 22.3,
+  "lat_p95_s": 26.7,
+  "samples": [
+    {
+      "title": "United States Trade Representative",
+      "task": "sum",
+      "nimg": 2,
+      "out": "The Office of the United States Trade Representative (USTR) is a Cabinet-level agency within the Executive Office of the President. As illustrated by its official seal and flag\u2014which feature the American bald eagle and the agency's full title\u2014the USTR serves as the primary advisor, negotiator, and spokesperson for the president on international trade matters.\n\nEstablished in 1962, the USTR leads bilateral and multilateral trade negotiations and coordinates policy across various government agenci"
+    },
+    {
+      "title": "Snow removal",
+      "task": "sum",
+      "nimg": 2,
+      "out": "Snow removal is the process of clearing snow and ice to ensure safe travel for households, businesses, and governments. The article distinguishes between **de-icing** (removing existing ice) and **anti-icing** (preventing ice formation). Methods range from mechanical plowing and vacuuming to chemical applications using rock salt, brines, or organic compounds. Some advanced infrastructure incorporates heated pavement or specialized chemicals directly into the asphalt.\n\nIndividuals typically clear"
+    },
+    {
+      "title": "New Croton Dam",
+      "task": "sum",
+      "nimg": 2,
+      "out": "The New Croton Dam is a masonry gravity dam located near Croton-on-Hudson, New York. Designed by Alphonse Fteley and constructed between 1892 and 1906, it was the tallest dam in the world upon completion. Standing 297 feet high, the dam creates the New Croton Reservoir, which provides a vital portion of New York City's water supply.\n\nThe construction process was an immense undertaking that involved diverting the Croton River and recruiting a diverse workforce, including stonemasons from southern"
+    },
+    {
+      "title": "Century of humiliation",
+      "task": "sum",
+      "nimg": 2,
+      "out": "The \"Century of Humiliation\" is a Chinese historiographical concept describing the period from the end of the First Opium War (1842) to the founding of the People's Republic of China in 1949. This era is characterized by the decline of the Qing dynasty and the Republic of China, marked by foreign intervention, unequal treaties, and territorial losses to Western powers, Russia, and Japan.\n\nThe provided images illustrate the bookends of this era: one map shows the vast extent of the \"Empire of the"
+    },
+    {
+      "title": "Ogre Battle: The March of the Black Queen",
+      "task": "sum",
+      "nimg": 2,
+      "out": "*Ogre Battle: The March of the Black Queen* is a 1993 real-time tactical RPG developed by Quest Corporation and directed by Yasumi Matsuno. Originally released for the Super NES, the game was later ported to PlayStation and Sega Saturn. As seen in the provided box art, the game is presented as an \"ultimate fantasy simulation R.P.G.\" featuring a diverse cast of creatures and warriors.\n\nThe plot follows a player-defined \"Opinion Leader\" guiding a revolution to overthrow the corrupt Zeteginean Empi"
+    },
+    {
+      "title": "Lousberg",
+      "task": "sum",
+      "nimg": 1,
+      "out": "The Lousberg is a 264-meter elevation on the northern edge of Aachen's historic center. Geologically, it is a Cretaceous inlier mountain formed by marine sediments and tectonic movements. Its history is marked by significant human activity, beginning in the Neolithic period when it served as a major flint quarry for tool production. Later, its limestone was used for Roman baths and medieval fortifications.\n\nIn the early 19th century, the Lousberg was transformed into one of Europe's first citize"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "label": "gemma-bf16",
+  "model": "google/gemma-4-31B-it",
+  "wall_s": 738.6,
+  "requests_done": 456,
+  "errors": 0,
+  "articles_per_hr": 2223,
+  "prompt_tok_s": 1965,
+  "output_tok_s": 188,
+  "avg_imgs_per_req": 1.92,
+  "avg_prompt_tok": 3182,
+  "avg_out_tok": 304,
+  "lat_p50_s": 37.3,
+  "lat_p95_s": 46.3,
+  "samples": [
+    {
+      "title": "United States Trade Representative",
+      "task": "sum",
+      "nimg": 2,
+      "out": "The Office of the United States Trade Representative (USTR) is a Cabinet-level agency within the Executive Office of the President. As shown in the provided seal and flag, the agency operates under the authority of the President of the United States. Its primary mission is to develop and promote U.S. foreign trade policies, lead bilateral and multilateral negotiations, and serve as the president's principal trade spokesperson.\n\nEstablished in 1962 as the Office of the Special Trade Representativ"
+    },
+    {
+      "title": "Margaret Chappellsmith",
+      "task": "sum",
+      "nimg": 1,
+      "out": "Margaret Chappellsmith (1806\u20131883) was a prominent 19th-century socialist lecturer and journalist active in England and the United States. Originally a Baptist, she was deeply influenced by Robert Owen and William Cobbett, leading her to campaign for communitarianism, currency reform, and women's rights. A charismatic speaker, she drew large crowds across London and other cities, though her controversial views on marriage and divorce often provoked public hostility and unfounded accusations rega"
+    },
+    {
+      "title": "Snow removal",
+      "task": "sum",
+      "nimg": 2,
+      "out": "Snow removal is the essential process of clearing snow and ice to ensure safe travel for households, businesses, and governments. The process is divided into **de-icing** (removing existing ice) and **anti-icing** (preventing ice formation). Methods range from mechanical tools, like the plows shown in the provided images, to chemical treatments using rock salt, calcium chloride, or organic compounds. Some advanced urban areas even use heated pavement or hot water systems.\n\nIndividuals typically "
+    },
+    {
+      "title": "Century of humiliation",
+      "task": "sum",
+      "nimg": 2,
+      "out": "The \"Century of Humiliation\" is a Chinese historiographical concept describing the period from the end of the First Opium War (1842) to the establishment of the People's Republic of China in 1949. This era is characterized by the decline of the Qing dynasty and the Republic of China, marked by foreign intervention, unequal treaties, and subjugation by Western powers, Russia, and Japan.\n\nThe provided images illustrate the bookends of this narrative: one map shows the vast extent of the \"Empire of"
+    },
+    {
+      "title": "Ogre Battle: The March of the Black Queen",
+      "task": "sum",
+      "nimg": 2,
+      "out": "*Ogre Battle: The March of the Black Queen* is a 1993 real-time tactical RPG developed by Quest Corporation and directed by Yasumi Matsuno. Originally released for the Super NES\u2014as seen in the provided box art featuring a diverse array of fantasy warriors\u2014the game was later ported to the PlayStation and Sega Saturn.\n\nThe plot follows a player-defined \"Opinion Leader\" heading a revolution to liberate the continent of Zetegenia from the corrupt Empress Endora and the dark mage Rashidi. The gamepla"
+    },
+    {
+      "title": "Edward Steichen",
+      "task": "sum",
+      "nimg": 2,
+      "out": "Edward Steichen (1879\u20131973) was a prolific Luxembourgish-American photographer, painter, and curator who significantly shaped 20th-century visual art. A pioneer of fashion photography, he transitioned from a \"Pictorialist\" style\u2014characterized by the soft-focus, painterly aesthetic seen in the provided portrait of a man in a hat and coat\u2014to a more direct, \"straight\" photography approach. He achieved immense commercial success as the chief photographer for *Vogue* and *Vanity Fair*.\n\nSteichen's ca"
+    }
+  ]
+}

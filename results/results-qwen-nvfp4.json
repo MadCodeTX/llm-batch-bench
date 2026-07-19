@@ -1,0 +1,53 @@
+{
+  "label": "qwen-nvfp4",
+  "model": "nvidia/Qwen3.6-27B-NVFP4",
+  "wall_s": 725.5,
+  "requests_done": 852,
+  "errors": 0,
+  "articles_per_hr": 4228,
+  "prompt_tok_s": 3683,
+  "output_tok_s": 382,
+  "avg_imgs_per_req": 1.94,
+  "avg_prompt_tok": 3136,
+  "avg_out_tok": 325,
+  "lat_p50_s": 21.5,
+  "lat_p95_s": 23.3,
+  "samples": [
+    {
+      "title": "United States Trade Representative",
+      "task": "sum",
+      "nimg": 2,
+      "out": "The Office of the United States Trade Representative (USTR) is a federal agency within the Executive Office of the President, responsible for developing and promoting U.S. foreign trade policies. The attached images display the official seal and flag of the USTR; the seal features the Great Seal of the United States (an eagle with an olive branch and arrows) surrounded by the text \"Executive Office of the President of the United States\" and \"The United States Trade Representative.\"\n\nEstablished "
+    },
+    {
+      "title": "Queen Mary University of London",
+      "task": "sum",
+      "nimg": 2,
+      "out": "Queen Mary University of London (QMUL) is a prominent public research university in East London and a member of the federal University of London and the Russell Group. As depicted in the provided logo, the institution is currently known as Queen Mary University of London, though it was formerly Queen Mary and Westfield College.\n\nThe university traces its origins to the People's Palace, founded in the mid-Victorian era to provide education for the East End. It evolved into East London College in "
+    },
+    {
+      "title": "New Croton Dam",
+      "task": "sum",
+      "nimg": 2,
+      "out": "Based on the article and images provided, here is a summary:\n\nThe New Croton Dam is a massive masonry gravity dam located in Croton-on-Hudson, New York, serving as a vital component of the New York City water supply system. Designed by Alphonse Fteley, construction began in 1892 and was completed in 1906. At the time of its completion, the structure was the tallest dam in the world, standing 297 feet (91 m) high and spanning 266 feet (81 m) across its base. The dam holds up to 19 billion gallons"
+    },
+    {
+      "title": "Ogre Battle: The March of the Black Queen",
+      "task": "sum",
+      "nimg": 2,
+      "out": "**Summary**\n\n*Ogre Battle: The March of the Black Queen* is a 1993 real-time tactical role-playing game developed by Quest Corporation for the Super NES. As the first entry in the Ogre Battle series, it was directed by Yasumi Matsuno and designed with Akihiko Yoshida. The game was later ported to the Sega Saturn, PlayStation, and mobile platforms.\n\nThe narrative follows a player-created \"Opinion Leader\" who commands the Liberation Army in a revolution against the corrupt Zeteginean Empire, ruled"
+    },
+    {
+      "title": "Lousberg",
+      "task": "sum",
+      "nimg": 1,
+      "out": "The Lousberg is a prominent 264-meter-high hill on the northern edge of Aachen\u2019s historic center, now a lush forest and mountain park. Geologically, it is one of Aachen\u2019s three inlier mountains, formed during the Upper Cretaceous period from calcareous sediments and later shaped by tectonic activity. Its slopes contain valuable flint quarried in the Neolithic era for tool-making, with artifacts distributed across Europe.\n\nHistorically, the Lousberg was transformed into Europe\u2019s first citizen-ini"
+    },
+    {
+      "title": "Edward Steichen",
+      "task": "sum",
+      "nimg": 2,
+      "out": "Edward Steichen (1879\u20131973) was a Luxembourgish-American photographer, painter, and curator who significantly influenced the art of photography. Born in Luxembourg and emigrating to the United States as an infant, he began his career in Milwaukee before moving to Paris to study art. There, he met Alfred Stieglitz, with whom he co-founded the 291 Gallery, introducing European modernists like Picasso and Rodin to American audiences.\n\nSteichen is credited as a pioneer of fashion photography. In 191"
+    }
+  ]
+}

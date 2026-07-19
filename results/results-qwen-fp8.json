@@ -1,0 +1,53 @@
+{
+  "label": "qwen-fp8",
+  "model": "Qwen/Qwen3.6-27B-FP8",
+  "wall_s": 748.9,
+  "requests_done": 875,
+  "errors": 0,
+  "articles_per_hr": 4206,
+  "prompt_tok_s": 3662,
+  "output_tok_s": 370,
+  "avg_imgs_per_req": 1.95,
+  "avg_prompt_tok": 3134,
+  "avg_out_tok": 317,
+  "lat_p50_s": 20.3,
+  "lat_p95_s": 23.3,
+  "samples": [
+    {
+      "title": "Snow removal",
+      "task": "sum",
+      "nimg": 2,
+      "out": "Snow removal is the process of clearing snow to ensure safety and ease of travel, performed by individuals, governments, and commercial contractors. The article outlines two primary chemical methods: de-icing, which removes existing ice using mechanical means or salts, and anti-icing, which applies chemicals like brine before a storm to prevent snow adhesion. While rock salt is common, modern methods utilize organic compounds and liquid melters to reduce environmental impact and improve effectiv"
+    },
+    {
+      "title": "Margaret Chappellsmith",
+      "task": "sum",
+      "nimg": 1,
+      "out": "Based on the provided text and image, here is a summary:\n\nMargaret Chappellsmith (1806\u20131883) was a prominent 19th-century socialist lecturer and writer active in both England and the United States. Born in London, she became a staunch follower of Robert Owen, eventually becoming a salaried lecturer for the Owenite movement. She was renowned for her charismatic public speaking, addressing controversial topics such as currency reform, women\u2019s rights, and marriage. The accompanying image shows a se"
+    },
+    {
+      "title": "United States Trade Representative",
+      "task": "sum",
+      "nimg": 2,
+      "out": "The Office of the United States Trade Representative (USTR) is a federal agency within the Executive Office of the President responsible for developing and promoting U.S. foreign trade policy. The attached images display the official seal of the USTR, featuring an eagle holding an olive branch and arrows, symbolizing the balance between peace and defense in trade relations.\n\nEstablished by the Trade Expansion Act of 1962, the USTR coordinates trade policy with other government agencies and leads"
+    },
+    {
+      "title": "Levi Eshkol",
+      "task": "sum",
+      "nimg": 2,
+      "out": "Levi Eshkol (1895\u20131969), shown in the provided portrait wearing glasses and a suit, was the second Prime Minister of Israel, serving from 1963 until his death in office in 1969. Born in the Russian Empire, Eshkol immigrated to Palestine in 1914 and became a foundational figure in the Zionist movement. He was instrumental in establishing key institutions such as the Histadrut, the Haganah, and the Mekorot water company.\n\nThe second image displays Eshkol\u2019s signature, representing his long tenure i"
+    },
+    {
+      "title": "New Croton Dam",
+      "task": "sum",
+      "nimg": 2,
+      "out": "The New Croton Dam, a masonry gravity dam located near Croton-on-Hudson, New York, is a vital component of New York City\u2019s water supply system. Constructed between 1892 and 1906 under the design of engineer Alphonse Fteley, it was the world\u2019s tallest dam upon completion, standing 297 feet high. The dam impounds up to 19 billion gallons of water in the New Croton Reservoir, which was created by submerging the original Old Croton Dam and surrounding farmland.\n\nThe first image provides an aerial vi"
+    },
+    {
+      "title": "Ogre Battle: The March of the Black Queen",
+      "task": "sum",
+      "nimg": 2,
+      "out": "**Ogre Battle: The March of the Black Queen** is a 1993 real-time tactical RPG developed by Quest Corporation and directed by Yasumi Matsuno. Originally released for the Super NES, the game was later ported to the Sega Saturn, PlayStation, and Virtual Console.\n\nThe game is set in the Zeteginean Empire, which was conquered 25 years prior by Empress Endora and her dark mage, Rashidi. The player assumes the role of the \"Opinion Leader,\" commanding the Liberation Army to overthrow the corrupt regime"
+    }
+  ]
+}

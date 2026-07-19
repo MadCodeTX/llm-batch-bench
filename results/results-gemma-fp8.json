@@ -1,0 +1,53 @@
+{
+  "label": "gemma-fp8",
+  "model": "RedHatAI/gemma-4-31B-it-FP8-block",
+  "wall_s": 732.6,
+  "requests_done": 615,
+  "errors": 0,
+  "articles_per_hr": 3022,
+  "prompt_tok_s": 2682,
+  "output_tok_s": 255,
+  "avg_imgs_per_req": 1.93,
+  "avg_prompt_tok": 3194,
+  "avg_out_tok": 304,
+  "lat_p50_s": 27.7,
+  "lat_p95_s": 33.8,
+  "samples": [
+    {
+      "title": "Snow removal",
+      "task": "sum",
+      "nimg": 2,
+      "out": "Snow removal is the essential process of clearing snow and ice to ensure safe travel for households, businesses, and governments. The article distinguishes between **de-icing** (removing existing ice) and **anti-icing** (preventing ice formation). Methods range from mechanical plowing and scraping to chemical treatments using rock salt, brines, or organic compounds. Some advanced infrastructure uses heated pavement or embedded chemicals to melt snow automatically.\n\nIndividuals typically clear dr"
+    },
+    {
+      "title": "United States Trade Representative",
+      "task": "sum",
+      "nimg": 2,
+      "out": "The Office of the United States Trade Representative (USTR) is a Cabinet-level agency within the Executive Office of the President responsible for developing and promoting U.S. foreign trade policies. As shown in the provided seal and flag, the office operates under the authority of the President of the United States. The USTR serves as the primary advisor, negotiator, and spokesperson on trade matters, with the current representative being Jamieson Greer.\n\nEstablished in 1962, the agency coordi"
+    },
+    {
+      "title": "New Croton Dam",
+      "task": "sum",
+      "nimg": 2,
+      "out": "The New Croton Dam is a masonry gravity dam located near Croton-on-Hudson, New York. Built between 1892 and 1906 and designed by Alphonse Fteley, it was the tallest dam in the world upon completion. Standing 297 feet high, it creates the New Croton Reservoir, which provides a portion of New York City's water supply.\n\nThe project replaced the Old Croton Dam to meet the city's growing water needs, though its construction was marked by land disputes and labor unrest. To build the structure, workers"
+    },
+    {
+      "title": "Century of humiliation",
+      "task": "sum",
+      "nimg": 2,
+      "out": "The \"Century of Humiliation\" is a Chinese historiographical concept spanning from the end of the First Opium War (1842) to the establishment of the People's Republic of China (1949). This period is characterized by the decline of the Qing dynasty and the Republic of China, marked by foreign intervention, unequal treaties, and subjugation by Western powers, Russia, and Japan.\n\nThe provided images illustrate the bookends of this era: one map shows the vast extent of the \"Empire of the Great Qing\" "
+    },
+    {
+      "title": "Ogre Battle: The March of the Black Queen",
+      "task": "sum",
+      "nimg": 2,
+      "out": "*Ogre Battle: The March of the Black Queen* is a 1993 real-time tactical RPG developed by Quest Corporation and directed by Yasumi Matsuno. Originally released for the Super NES, the game follows a player-defined \"Opinion Leader\" heading a revolution to overthrow the corrupt Zeteginean Empire and its evil Empress.\n\nThe gameplay blends real-time movement on a world map\u2014as seen in the provided screenshot showing units navigating a lush, island-based terrain\u2014with RPG character development. Players "
+    },
+    {
+      "title": "Edward Steichen",
+      "task": "sum",
+      "nimg": 2,
+      "out": "Edward Steichen (1879\u20131973) was a prolific Luxembourgish-American photographer, painter, and curator who played a pivotal role in establishing photography as a fine art. A pioneer of fashion photography, he produced the first modern fashion images for *Art et D\u00e9coration* in 1911 and later became the highest-paid photographer in the world while working for *Vogue* and *Vanity Fair*.\n\nHis artistic evolution is evident in the provided images: one shows a moody, atmospheric portrait of a man in a ha"
+    }
+  ]
+}
