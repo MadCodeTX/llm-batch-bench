@@ -46,15 +46,25 @@ clean with the included scripts) plus a home dual-4090 box for comparison.
   extraction) at ~4.2K articles/hour on a single mid-tier card.
 - Output quality (spot-checked samples in `results/`): coherent and on-task across all quants.
 
-## Home server comparison — 2×RTX 4090 (48GB, TP=2)
+## Home server comparison — 2×RTX 4090 (48GB, TP=2, Ada/Marlin)
 
-*(runs in progress — same driver, same frozen corpus, results landing here shortly)*
+Same driver, same frozen corpus, same request mix. vLLM with per-model tuned configs
+(`VLLM_TEST_FORCE_FP8_MARLIN=1`, FP8 KV cache).
 
-| config | articles/hr | prompt tok/s | out tok/s | p50 lat |
-|---|---|---|---|---|
-| Qwen3.6-27B FP8 (Marlin) | TBD | | | |
-| Qwen3.6-27B NVFP4 (Marlin) | TBD | | | |
-| Gemma-4-31B QAT w4a16 | TBD | | | |
+| config | articles/hr | prompt tok/s | out tok/s | p50 lat | vs rented Blackwell |
+|---|---|---|---|---|---|
+| Qwen3.6-27B NVFP4 (Marlin W4A16) | **2,353** | 2,028 | 211 | 38.7s | 56% |
+| Qwen3.6-27B FP8 (Marlin) | 1,688 | 1,443 | 148 | 51.3s | 40% |
+| Gemma-4-31B QAT w4a16 | 1,614 | 1,418 | 157 | 53.9s | 42% |
+
+**Takeaways:**
+- **4-bit wins even harder on Ada than on Blackwell**: NVFP4-via-Marlin beats FP8-via-Marlin
+  by 39% on the same 4090s (bandwidth-bound — half the weight traffic).
+- The home box sustains **40–56% of the $1.89/hr Blackwell card's throughput**. At ~0.7 kW
+  system draw and $0.15/kWh, that's roughly **$0.04–0.06 per 1,000 articles in marginal
+  electricity** — an order of magnitude below the ~$0.45–0.50 rented — if you already own
+  the hardware and don't count your capex.
+- Zero request failures on either platform across all 8 completed configs.
 
 ## Bonus: raw throughput sweep, Qwen3.6-35B-A3B-FP8 (MoE, 3B active)
 

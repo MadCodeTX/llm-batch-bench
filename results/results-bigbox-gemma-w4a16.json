@@ -1,0 +1,53 @@
+{
+  "label": "bigbox-gemma-w4a16",
+  "model": "google/gemma-4-31B-it-qat-w4a16-ct",
+  "wall_s": 758.4,
+  "requests_done": 340,
+  "errors": 0,
+  "articles_per_hr": 1614,
+  "prompt_tok_s": 1418,
+  "output_tok_s": 157,
+  "avg_imgs_per_req": 1.9,
+  "avg_prompt_tok": 3164,
+  "avg_out_tok": 350,
+  "lat_p50_s": 53.9,
+  "lat_p95_s": 60.0,
+  "samples": [
+    {
+      "title": "New Croton Dam",
+      "task": "sum",
+      "nimg": 2,
+      "out": ""
+    },
+    {
+      "title": "The Summit of the Gods (film)",
+      "task": "ext",
+      "nimg": 1,
+      "out": ""
+    },
+    {
+      "title": "Evil Dead: The Game",
+      "task": "ext",
+      "nimg": 1,
+      "out": ""
+    },
+    {
+      "title": "This Other Eden (film)",
+      "task": "ext",
+      "nimg": 1,
+      "out": ""
+    },
+    {
+      "title": "Proserpinaca pectinata",
+      "task": "ext",
+      "nimg": 1,
+      "out": ""
+    },
+    {
+      "title": "Daniel Ellis (army captain)",
+      "task": "ext",
+      "nimg": 1,
+      "out": ""
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "label": "bigbox-qwen-fp8",
+  "model": "Qwen/Qwen3.6-27B-FP8",
+  "wall_s": 763.6,
+  "requests_done": 358,
+  "errors": 0,
+  "articles_per_hr": 1688,
+  "prompt_tok_s": 1443,
+  "output_tok_s": 148,
+  "avg_imgs_per_req": 1.91,
+  "avg_prompt_tok": 3078,
+  "avg_out_tok": 316,
+  "lat_p50_s": 51.3,
+  "lat_p95_s": 55.1,
+  "samples": [
+    {
+      "title": "Lousberg",
+      "task": "sum",
+      "nimg": 1,
+      "out": "The Lousberg is a prominent 264-meter hill on the northern edge of Aachen, Germany. As shown in the image, it is a densely wooded elevation that rises distinctly above the surrounding cityscape and residential areas, serving as a major green space and local landmark.\n\nGeologically, the Lousberg is an inlier mountain formed during the Upper Cretaceous period. It is composed of limestone and sand layers, including the \"Vaals Green Sands.\" The site holds significant archaeological value, having bee"
+    },
+    {
+      "title": "Proserpinaca pectinata",
+      "task": "ext",
+      "nimg": 1,
+      "out": "{\n  \"concepts\": [\n    {\n      \"name\": \"Proserpinaca pectinata\",\n      \"type\": \"Scientific Name\",\n      \"description\": \"The scientific name for the species commonly known as combleaf mermaidweed.\"\n    },\n    {\n      \"name\": \"Common Names\",\n      \"type\": \"Nomenclature\",\n      \"description\": \"Alternative names for the plant, including combleaf mermaidweed, comb-leaved mermaid-weed, and feathery mermaid-weed.\"\n    },\n    {\n      \"name\": \"Haloragaceae\",\n      \"type\": \"Family\",\n      \"description\": \"T"
+    },
+    {
+      "title": "This Other Eden (film)",
+      "task": "ext",
+      "nimg": 1,
+      "out": "```json\n{\n\"concepts\": [\n{\n\"name\": \"This Other Eden\",\n\"type\": \"Film\",\n\"description\": \"A 1959 Irish comedy-drama film directed by Muriel Box, adapted from a play by Louis D'Alton.\"\n},\n{\n\"name\": \"Muriel Box\",\n\"type\": \"Director\",\n\"description\": \"The British director of the film, notable for being the first woman to direct an Irish feature film.\"\n},\n{\n\"name\": \"Audrey Dalton\",\n\"type\": \"Actor\",\n\"description\": \"The lead actress who plays the role of Maire McRoarty.\"\n},\n{\n\"name\": \"Leslie Phillips\",\n\"type"
+    },
+    {
+      "title": "The Summit of the Gods (film)",
+      "task": "ext",
+      "nimg": 1,
+      "out": "{\n  \"concepts\": [\n    {\n      \"name\": \"The Summit of the Gods\",\n      \"type\": \"Film\",\n      \"description\": \"A 2021 French-language animated adventure drama film directed by Patrick Imbert, based on the manga by Jiro Taniguchi.\"\n    },\n    {\n      \"name\": \"Jiro Taniguchi\",\n      \"type\": \"Person\",\n      \"description\": \"The Japanese manga artist who wrote and illustrated the original source material for the film.\"\n    },\n    {\n      \"name\": \"Patrick Imbert\",\n      \"type\": \"Person\",\n      \"descripti"
+    },
+    {
+      "title": "Evil Dead: The Game",
+      "task": "ext",
+      "nimg": 1,
+      "out": "{\n  \"concepts\": [\n    {\n      \"name\": \"Evil Dead: The Game\",\n      \"type\": \"Video Game\",\n      \"description\": \"A 2022 asymmetric survival horror game developed by Saber Madrid and published by Boss Team Games, featuring characters from the Evil Dead franchise.\"\n    },\n    {\n      \"name\": \"Asymmetric Multiplayer\",\n      \"type\": \"Gameplay Mechanic\",\n      \"description\": \"A game mode where players are divided into uneven teams with different roles and objectives; in this game, 4 Survivors play agai"
+    },
+    {
+      "title": "Daniel Ellis (army captain)",
+      "task": "ext",
+      "nimg": 1,
+      "out": "{\n  \"concepts\": [\n    {\n      \"name\": \"Daniel Ellis\",\n      \"type\": \"Person\",\n      \"description\": \"A Union Army captain and guerrilla leader during the American Civil War, known as 'The Old Red Fox'.\"\n    },\n    {\n      \"name\": \"The Old Red Fox\",\n      \"type\": \"Nickname\",\n      \"description\": \"The moniker given to Daniel Ellis due to his cunning ability to evade capture by Confederate forces while leading fugitives through the mountains.\"\n    },\n    {\n      \"name\": \"East Tennessee Unionism\",\n  "
+    }
+  ]
+}

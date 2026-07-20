@@ -1,0 +1,53 @@
+{
+  "label": "bigbox-qwen-nvfp4",
+  "model": "nvidia/Qwen3.6-27B-NVFP4",
+  "wall_s": 728.3,
+  "requests_done": 476,
+  "errors": 0,
+  "articles_per_hr": 2353,
+  "prompt_tok_s": 2028,
+  "output_tok_s": 211,
+  "avg_imgs_per_req": 1.92,
+  "avg_prompt_tok": 3103,
+  "avg_out_tok": 323,
+  "lat_p50_s": 38.7,
+  "lat_p95_s": 42.9,
+  "samples": [
+    {
+      "title": "Lousberg",
+      "task": "sum",
+      "nimg": 1,
+      "out": "Based on the provided text and the image, here is a summary of the article:\n\nThe Lousberg is a prominent 264-meter elevation on the northern edge of Aachen\u2019s historic center. Geologically, it is an inlier mountain formed during the Upper Cretaceous period. The site is historically significant for its Neolithic flint mines, which produced roughly 300,000 axe blanks distributed across Europe.\n\nThe image shows the Lousberg as a lush, forested hill rising above the city, illustrating its current sta"
+    },
+    {
+      "title": "Century of humiliation",
+      "task": "sum",
+      "nimg": 2,
+      "out": "Based on the article and the provided images, the \"Century of Humiliation\" is a Chinese historiographical concept describing the period from the First Opium War (1839\u20131842) to the establishment of the People's Republic of China in 1949. This era is characterized by the decline of the Qing dynasty, political fragmentation, and subjugation by Western powers, Russia, and Japan.\n\nThe first image, a map of the \"Empire of the Great Qing\" from 1820, illustrates the vast territorial extent of China prio"
+    },
+    {
+      "title": "Queen Mary University of London",
+      "task": "sum",
+      "nimg": 2,
+      "out": "Queen Mary University of London (QMUL) is a prominent public research university in East London and a member of the Russell Group. The institution traces its roots to the People\u2019s Palace, founded in the mid-Victorian era to provide education to the East End, which later evolved into East London College and Queen Mary College. In 1989, it merged with Westfield College to form Queen Mary & Westfield College.\n\nQMUL is organized into three faculties: Humanities and Social Sciences, Science and Engin"
+    },
+    {
+      "title": "Ogre Battle: The March of the Black Queen",
+      "task": "sum",
+      "nimg": 2,
+      "out": "**Summary**\n\n*Ogre Battle: The March of the Black Queen* is a 1993 real-time tactical role-playing game developed by Quest Corporation and directed by Yasumi Matsuno. As the first entry in the Ogre Battle series, it was originally released for the Super NES and later ported to other platforms. The game is set in the Zeteginean Empire, where the player leads a revolution against the corrupt Empress Endora and her dark mage, Rashidi.\n\nThe gameplay blends real-time strategy with RPG elements. On th"
+    },
+    {
+      "title": "Snow removal",
+      "task": "sum",
+      "nimg": 2,
+      "out": "Snow removal is the process of clearing snow and ice from surfaces like roads, sidewalks, and roofs to ensure safety and accessibility. It is performed by individuals, property owners, and professional contractors using various methods.\n\nDe-icing involves removing existing ice or preventing its formation. This is done mechanically with plows or chemically using salts (like rock salt, calcium chloride) and brines. Anti-icing, the application of chemicals before a storm, helps prevent snow from bo"
+    },
+    {
+      "title": "Margaret Chappellsmith",
+      "task": "sum",
+      "nimg": 1,
+      "out": "**Summary**\n\nMargaret Chappellsmith (1806\u20131883) was a prominent 19th-century socialist lecturer and writer known for her advocacy of communitarianism, currency reform, and women's rights. Born in London, she became a key figure in the Robert Owen movement, delivering charismatic lectures on social issues and performing secular naming ceremonies. She was also a prolific writer, contributing to publications like *The Dispatch* and *New Moral World*.\n\nThe attached image is a sepia-toned portrait of"
+    }
+  ]
+}
